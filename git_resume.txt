@@ -1,0 +1,16 @@
+
+git restore <fichier>       # annuler modifs non stagées
+git restore --staged <fichier> # retirer du stage
+git reset <commit>          # déplacer HEAD (garde les modifs)
+git reset --hard <commit>   # déplacer HEAD (efface tout)
+git revert <commit>         # annuler un commit en créant un nouveau
+git clean -fd               # supprimer fichiers non trackés
+
+git remote -v               # voir les remotes
+git remote add origin <url> # ajouter un remote
+git fetch                   # récupérer sans fusionner
+git pull                    # récupérer + fusionner
+git push                    # envoyer les commits
+git push -u origin <branche> # push + définir la branche amont
+git push --force-with-lease # push forcé (sécurisé)
+git push --force            # push forcé (dangereux)
