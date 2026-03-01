@@ -1,0 +1,5 @@
+
+git add <fichier>           # ajouter un fichier au stage
+git add .                   # tout ajouter
+git commit -m "message"     # créer un commit
+git commit --amend          # modifier le dernier commit
